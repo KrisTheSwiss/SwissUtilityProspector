@@ -1,0 +1,10 @@
+# inputs and outputs — regenerable, and the cache contains scraped domains
+vse.csv
+vse*.csv
+prospects.csv
+prospects-*.csv
+members_cache.json
+
+# python
+__pycache__/
+*.pyc
